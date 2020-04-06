@@ -18,7 +18,7 @@ Para formação dos grupos devem preencher num grupo disponível desta [*workshe
 3. O utilizador Github onde o repositório do grupo é criado - coluna `User repositório`
   
 No repositório do aluno definido no ponto 3, criar um repositório privado com o nome **igual** ao presente na coluna `Nome do Repositório a criar`.
-Nesse repositório, atribuir permissões de leitura ao user `jtrindade` e de escrita aos restantes elementos do grupo.
+Nesse repositório, adicionar como colaboradores o utilizador `jtrindade` e os restantes elementos do grupo.
 
 ---
 
